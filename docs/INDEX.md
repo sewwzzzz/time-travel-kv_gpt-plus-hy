@@ -46,6 +46,7 @@
 | ADR-0001 | 采用三层文档治理与 SDD 流程 | accepted |
 | ADR-0002 | 门禁覆盖补强与成本口径 | accepted |
 | ADR-0003 | 首发版本重发的取舍 | accepted |
+| ADR-0004 | [用单一事件表支持全库回滚](decisions/0004-用单一事件表支持全库回滚.md) | accepted |
 
 新 ADR 从 `0001` 起顺序编号，模板在 `docs/templates/adr-template.md`。
 
@@ -64,6 +65,7 @@
 | 0003 | 补一页说明，讲清接入后哪些文件能删、哪些不能删 | done | 迷你 | 2026-12-04 | `docs/changes/0003-file-disposition-guide/`，已推送，并随 `v1.0.0` 重发并入首发版本（见 `CHG-0004`） |
 | 0004 | 重发 v1.0.0，把首发后补充的内容并入首发版本 | done | 完整 | 2026-12-04 | `docs/changes/0004-reissue-v100/`，维护者授权后发布，ADR-0003 已接受 |
 | 0005 | 补一页高质量代码约束接入指南，并在引导中提醒使用者添加 | draft | 迷你 | 2026-12-26 | `docs/changes/0005-high-quality-code-constraints/`，待人评审批准 |
+| 0006 | [可回滚的本地键值存储](changes/0006-kv-store/README.md) | approved | 完整 | 2026-12-27 | 维护者已批准需求、设计、任务、验证并接受 ADR-0004，已放行；沿用实验 REQ-0006-01 至 REQ-0006-06 编号 |
 
 填好的完整流程范本见 `examples/0001-example-full/`。新包编号取上表最大值 +1，命名 `NNNN-短横线英文标题`。
 
